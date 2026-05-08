@@ -1,0 +1,53 @@
+{
+  "badgeTitle": "DOCUMENT STUDIO",
+  "heroTitle": "Dosya Dönüşümü, daha düzgün ve daha profesyonel",
+  "heroTitleLine1": "Dosya Dönüşümü",
+  "heroTitleAccent": "daha düzgün ve daha profesyonel",
+  "heroDescription": "Ayni panelde format sec, dosyalari birak, ciktilari numarali ZIP olarak indir.",
+  "heroTitleSuffix": "",
+  "sessionSummary": "Oturum Ozeti",
+  "readyFiles": "Hazir Dosya",
+  "activeMode": "Aktif Mod",
+  "cta": {
+    "toPdf": "PDF'e Dönüştür",
+    "toXls": "XLS'e Dönüştür",
+    "toJpg": "JPG'ye Dönüştür"       
+  },
+  "modes": {
+    "toPdf": "Ofis dosyalarini ve gorselleri standart PDF akisina cevirir.",
+    "toXls": "Tablo agirlikli JSON/CSV/HTML verisini analiz edilebilir XLSX raporuna donusturur.",
+    "toJpg": "Belge icerigini sunum ve raporlar icin gorsele aktarir."
+  },
+  "visitorLabel": "Ziyaretci",
+  "tabs": {
+    "toPdf": "toPDF",
+    "toXls": "toXLS",
+    "toJpg": "toJPG"
+  },
+  "tabSub": {
+    "toPdf": "Belge standardizasyonu",
+    "toXls": "Veri odakli raporlama",
+    "toJpg": "Sunum icin gorsel cikti"
+  },
+  "drop": {
+    "title": "Dosyalari surukleyip birakin",
+    "hint": "veya tiklayip bilgisayarinizdan secin"
+  },
+  "selectedFilesHeader": "Secilen Dosyalar",
+  "splitHeading": "Parcalara Bol",
+  "splitText": "Acikken her dokuman sayfa sayfa ayrilir ve ZIP icinde 1.pdf, 2.pdf, 3.pdf... olarak indirilir.",
+  "historyHeading": "Dönüşüm Geçmişi",
+  "historySubtitle": "Son başarılı dönüşümler bu tarayıcıda yerel olarak saklanır.",
+  "historyEmpty": "Henüz dönüşüm yok. Tamamlanan işler burada görünecek.",
+  "historySplitPages": "Sayfa sayfa",
+  "historySingleFile": "Tek dosya",
+  "historyFilesLabel": "Dosyalar",
+  "historyMoreSuffix": "daha",
+  "historyNoFiles": "Dosya adı kaydedilmedi",
+  "downloading": "Cikti dosyaları oluşturuluyor...",
+  "converting": "Donusturuluyor...",
+  "convertDone": "Başarılı! İndirme başladı."
+  ,
+  "pdfSplit": "PDF'e Dönüştür (Sayfa Sayfa)",
+  "convertingEmoji": "🔄 Donusturuluyor..."
+}

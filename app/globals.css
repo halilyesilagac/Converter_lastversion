@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+:root {
+  --background: #eef2f7;
+  --foreground: #1e293b;
+  --surface: #f8fafc;
+  --surface-strong: #e2e8f0;
+  --accent: #1d4ed8;
+  --accent-2: #1e40af;
+  --ring: #1d4ed833;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sora), "Segoe UI", sans-serif;
+  letter-spacing: 0.01em;
+}
+
+::selection {
+  background: #1d4ed833;
+  color: #0f172a;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid #1d4ed873;
+  outline-offset: 2px;
+}
+
+.studio-backdrop {
+  background:
+    radial-gradient(circle at 15% 20%, rgba(30, 64, 175, 0.18), transparent 38%),
+    radial-gradient(circle at 85% 10%, rgba(29, 78, 216, 0.16), transparent 40%),
+    radial-gradient(circle at 50% 100%, rgba(15, 23, 42, 0.08), transparent 45%),
+    linear-gradient(135deg, #edf2f8 0%, #f8fafc 45%, #e8eef6 100%);
+}
+
+.studio-card {
+  background: linear-gradient(rgba(248, 250, 252, 0.93), rgba(241, 245, 249, 0.9));
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 24px 60px -30px rgba(15, 23, 42, 0.45);
+}
+
+.theme-corporate .studio-backdrop {
+  background:
+    radial-gradient(circle at 15% 20%, rgba(30, 64, 175, 0.18), transparent 38%),
+    radial-gradient(circle at 85% 10%, rgba(29, 78, 216, 0.16), transparent 40%),
+    radial-gradient(circle at 50% 100%, rgba(15, 23, 42, 0.08), transparent 45%),
+    linear-gradient(135deg, #edf2f8 0%, #f8fafc 45%, #e8eef6 100%);
+}
+
+.theme-forest .studio-backdrop {
+  background:
+    radial-gradient(circle at 15% 20%, rgba(6, 95, 70, 0.2), transparent 38%),
+    radial-gradient(circle at 85% 10%, rgba(21, 128, 61, 0.14), transparent 40%),
+    radial-gradient(circle at 50% 100%, rgba(15, 23, 42, 0.08), transparent 45%),
+    linear-gradient(135deg, #ecf8f2 0%, #f6fbf8 45%, #e6f3ea 100%);
+}
+
+.theme-sunset .studio-backdrop {
+  background:
+    radial-gradient(circle at 15% 20%, rgba(194, 65, 12, 0.2), transparent 38%),
+    radial-gradient(circle at 85% 10%, rgba(225, 29, 72, 0.12), transparent 40%),
+    radial-gradient(circle at 50% 100%, rgba(15, 23, 42, 0.08), transparent 45%),
+    linear-gradient(135deg, #fff4eb 0%, #fff9f5 45%, #ffeede 100%);
+}
+
+.theme-forest .studio-card {
+  background: linear-gradient(rgba(245, 252, 248, 0.94), rgba(236, 247, 241, 0.9));
+}
+
+.theme-sunset .studio-card {
+  background: linear-gradient(rgba(255, 250, 245, 0.94), rgba(255, 242, 232, 0.9));
+}
+
+.rise-in {
+  animation: rise-in 0.65s both;
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.grid-pattern {
+  background-image:
+    linear-gradient(rgba(15, 23, 42, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+  background-position: -1px -1px;
+}

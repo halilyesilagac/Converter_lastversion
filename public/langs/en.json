@@ -1,0 +1,53 @@
+{
+  "badgeTitle": "DOCUMENT STUDIO",
+  "heroTitle": "File Conversion, cleaner and more professional",
+  "heroTitleLine1": "File Conversion",
+  "heroTitleAccent": "cleaner and more professional",
+  "heroDescription": "Choose a format, drop files, and download numbered ZIP outputs from a single panel.",
+  "heroTitleSuffix": "",
+  "sessionSummary": "Session Summary",
+  "readyFiles": "Ready Files",
+  "activeMode": "Active Mode",
+  "cta": {
+    "toPdf": "Convert to PDF",
+    "toXls": "Convert to XLS",
+    "toJpg": "Convert to JPG"
+  },
+  "modes": {
+    "toPdf": "Converts office files and images into a standard PDF workflow.",
+    "toXls": "Transforms JSON/CSV/HTML table data into an XLSX report.",
+    "toJpg": "Renders document pages into JPG images for reports/presentations."
+  },
+  "visitorLabel": "Visitors",
+  "tabs": {
+    "toPdf": "toPDF",
+    "toXls": "toXLS",
+    "toJpg": "toJPG"                           
+  },
+  "tabSub": {
+    "toPdf": "Document standardization",
+    "toXls": "Data-focused reporting",
+    "toJpg": "Visual output for presentations"
+  },
+  "drop": {
+    "title": "Choose files or drop them here",
+    "hint": "or click to pick files from your computer"
+  },
+  "selectedFilesHeader": "Selected Files",
+  "splitHeading": "Split Into Pages",
+  "splitText": "When enabled, each document is split into separate page PDFs and added to ZIP as 1.pdf, 2.pdf...",
+  "historyHeading": "Conversion History",
+  "historySubtitle": "Your latest successful conversions are saved locally in this browser.",
+  "historyEmpty": "No conversions yet. Your finished jobs will appear here.",
+  "historySplitPages": "Split pages",
+  "historySingleFile": "Single file",
+  "historyFilesLabel": "Files",
+  "historyMoreSuffix": "more",
+  "historyNoFiles": "No file names saved",
+  "downloading": "Creating output files...",
+  "converting": "Converting...",
+  "convertDone": "Success! Download started."
+  ,
+  "pdfSplit": "Convert to PDF (Per Page)",
+  "convertingEmoji": "🔄 Converting..."
+}
